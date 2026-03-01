@@ -1,0 +1,16 @@
+{
+  "name": "know-your-niche",
+  "private": true,
+  "version": "0.1.0",
+  "workspaces": [
+    "apps/web",
+    "apps/api",
+    "packages/shared"
+  ],
+  "scripts": {
+    "dev:web": "npm --workspace @kyn/web run dev",
+    "dev:api": "npm --workspace @kyn/api run dev",
+    "build": "npm run build --workspaces",
+    "check": "npm run check --workspaces"
+  }
+}

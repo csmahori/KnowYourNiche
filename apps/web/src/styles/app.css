@@ -1,0 +1,115 @@
+:root {
+  font-family: Inter, system-ui, sans-serif;
+  color: #d7def0;
+  background: #090f1a;
+}
+
+body {
+  margin: 0;
+  background: radial-gradient(circle at top, #1e2d52, #090f1a 55%);
+}
+
+.app-shell {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 1.5rem;
+}
+
+.hero {
+  margin-bottom: 1rem;
+  animation: float-in 0.5s ease-out;
+}
+
+.grid-layout {
+  display: grid;
+  gap: 1rem;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+}
+
+.card {
+  background: rgba(11, 17, 30, 0.9);
+  border: 1px solid #2c3a64;
+  border-radius: 1rem;
+  padding: 1rem;
+  backdrop-filter: blur(6px);
+}
+
+label,
+fieldset {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+  margin-bottom: 0.8rem;
+}
+
+input,
+select,
+button {
+  border-radius: 0.6rem;
+  border: 1px solid #415688;
+  background: #111c34;
+  color: #d7def0;
+  padding: 0.55rem;
+}
+
+.primary {
+  background: linear-gradient(135deg, #5f83ff, #9e7dff);
+  border: 0;
+  font-weight: 600;
+}
+
+.progress-track {
+  width: 100%;
+  height: 0.7rem;
+  background: #1a2644;
+  border-radius: 0.5rem;
+  overflow: hidden;
+}
+
+.progress-bar {
+  height: 100%;
+  background: linear-gradient(135deg, #00d4ff, #4df2a1);
+  transition: width 300ms ease;
+}
+
+.chip-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+}
+
+.chip,
+.chip-button {
+  font-size: 0.8rem;
+  border-radius: 999px;
+  padding: 0.35rem 0.7rem;
+}
+
+.chip.active,
+.chip-button.active {
+  background: #4df2a1;
+  color: #021a12;
+}
+
+.space-between {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.recommendation {
+  border-top: 1px solid #2c3a64;
+  margin-top: 0.7rem;
+  padding-top: 0.7rem;
+}
+
+@keyframes float-in {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
