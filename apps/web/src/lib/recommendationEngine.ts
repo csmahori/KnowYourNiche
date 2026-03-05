@@ -73,11 +73,11 @@ export function calculateRecommendationSnapshot(input: StudentInput): Recommenda
     (input.strengths.includes("Creative") ? 25 : 5) +
     (input.aspiration === "Social Impact" ? 15 : 10);
 
-  const weighted = [
+  const weighted: Array<[keyof typeof domainMap, number]> = [
     ["Technology & AI", techWeight],
     ["Digital Business", businessWeight],
     ["Design & Media", designWeight]
-  ] as const;
+  ];
 
   const recommendations = weighted
     .sort((a, b) => b[1] - a[1])
